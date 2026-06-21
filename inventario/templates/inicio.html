@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<style>
+
+.galeria-slider{
+    overflow: hidden;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    padding: 20px 0;
+}
+
+.galeria-track{
+    display: flex;
+    width: max-content;
+    animation: deslizar 40s linear infinite;
+}
+
+.galeria-track img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin-right: 15px;
+    border-radius: 10px;
+}
+
+@keyframes deslizar{
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-2560px);
+    }
+
+}
+
+.titulo-inicio{
+    font-family: "Uncial Antiqua", serif;
+    font-size: 5rem;
+}
+
+.descripcion-inicio{
+    font-weight: bold;
+}
+</style>
+
+<div class="text-center mt-5">
+
+    <h1 class="titulo-inicio">
+        Bienvenido al Sistema de Inventario
+    </h1>
+
+    <p class="lead descripcion-inicio">
+        Gestión de productos, categorías y proveedores.
+    </p>
+
+</div>
+
+<div class="galeria-slider">
+
+    <div class="galeria-track">
+
+        <img src="{% static 'img/1.png' %}">
+        <img src="{% static 'img/2.png' %}">
+        <img src="{% static 'img/3.png' %}">
+        <img src="{% static 'img/4.png' %}">
+        <img src="{% static 'img/5.png' %}">
+        <img src="{% static 'img/6.png' %}">
+        <img src="{% static 'img/7.png' %}">
+        <img src="{% static 'img/8.png' %}">
+        <img src="{% static 'img/9.png' %}">
+        <img src="{% static 'img/10.png' %}">
+
+        <!-- Copias -->
+        <img src="{% static 'img/1.png' %}">
+        <img src="{% static 'img/2.png' %}">
+        <img src="{% static 'img/3.png' %}">
+        <img src="{% static 'img/4.png' %}">
+        <img src="{% static 'img/5.png' %}">
+
+    </div>
+
+</div>
+
+{% endblock %}
